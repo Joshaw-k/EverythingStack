@@ -483,10 +483,3 @@
         )
     )
 )
-
-;; =============================================================================
-;; CONTRACT INITIALIZATION
-;; =============================================================================
-
-;; Contract is ready to use immediately after deployment
-;; Players can start creating games right away
